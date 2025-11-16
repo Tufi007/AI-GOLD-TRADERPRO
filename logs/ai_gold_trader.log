@@ -1,6 +1,0 @@
-2025-11-16 13:25:32 - root - INFO - Logging setup completed
-2025-11-16 13:25:32 - __main__ - ERROR - Error in backtest: [Errno 2] No such file or directory: '../config/main_config.yaml'
-2025-11-16 13:56:31 - root - INFO - Logging setup completed
-2025-11-16 13:56:31 - __main__ - ERROR - Error in backtest: [Errno 2] No such file or directory: '../config/main_config.yaml'
-2025-11-16 14:05:57 - root - INFO - Logging setup completed
-2025-11-16 14:05:57 - __main__ - ERROR - Error in backtest: [Errno 2] No such file or directory: '../config/main_config.yaml'

@@ -274,4 +274,36 @@ mlruns/
 # Data directories (adjust based on your data storage)
 data/raw/
 data/processed/
-data/external/
+data/external/# Virtual environments
+ai-trader-env/
+venv/
+env/
+.venv/
+
+# Byte code and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large data files
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.feather
+*.parquet
+
+# Model files (track with LFS if needed)
+*.model
+*.joblib
+*.pth
+*.pt
