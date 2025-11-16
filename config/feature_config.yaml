@@ -1,0 +1,20 @@
+# Technical Indicator Parameters
+technical_indicators:
+  ema_periods: [5, 10, 20, 50, 100]
+  rsi_periods: [7, 14, 21]
+  atr_periods: [7, 14]
+  bollinger_period: 20
+  bollinger_std: 2
+
+# Multi-timeframe Settings
+multi_timeframe:
+  base_timeframe: "1h"
+  comparison_timeframes: ["5m", "15m"]
+  lookback_periods: [5, 10, 20]
+
+# Macro Economic Data
+macro_indicators:
+  - "DXY"
+  - "US10Y"
+  - "VIX"
+  - "SPX"

@@ -1,0 +1,40 @@
+symbol: "XAUUSD"
+timeframes: ["1m", "5m", "15m", "1h", "4h", "daily"]
+
+# Risk Management
+risk_per_trade: 0.02  # 2% of equity
+max_daily_loss: 0.05  # 5% max daily drawdown
+
+# Trading Parameters
+tp_multiplier: 1.5
+sl_multiplier: 1.0
+min_confidence: 0.65
+
+# Data Sources
+data_sources:
+  market: "tradingview"  # or "yfinance"
+  macro: ["DXY", "US10Y", "VIX", "SPX"]
+  news: "newsapi"
+  
+# Feature Toggles
+enable_macro: true
+enable_news: true
+enable_sentiment: true
+
+# Model Settings
+models:
+  - "lightgbm"
+  - "xgboost" 
+  - "random_forest"
+use_ensemble: true
+
+# Live Deployment
+telegram:
+  enabled: true
+  token: "YOUR_TELEGRAM_TOKEN"
+  chat_id: "YOUR_CHAT_ID"
+
+broker:
+  enabled: false
+  name: "exness"
+  api_key: "YOUR_API_KEY"
